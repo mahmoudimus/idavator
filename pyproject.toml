@@ -40,7 +40,8 @@ Issues = "https://github.com/mahmoudimus/idavator/issues"
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.0",
+    # pytest-forked 1.7.5 exits with status 3 under pytest 9.2.
+    "pytest>=8.0,<9.2",
     "pytest-forked",
     # Fallback libclang for the AST oracle on platforms where IDA's bundled
     # libclang cannot parse a translation unit (notably the Linux idalib build,
